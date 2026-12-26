@@ -44,7 +44,7 @@ export function About() {
             <CardContent className="p-0">
               <div className="aspect-[4/3] bg-gradient-to-br from-accent/20 to-primary/20 relative overflow-hidden">
                 <img
-                  src="/professional-car-detailing-service-in-action.jpg"
+                  src="professional-car-detailing-service-in-action.jpg"
                   alt="Professional car detailing"
                   className="h-full w-full object-cover"
                 />

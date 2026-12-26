@@ -8,7 +8,7 @@ const testimonials = [
     content:
       "I recently had an amazing experience at Alam Car Care getting my car detailed! The quality of their work was top-notch—my car looked brand new inside and out. The service was quick and the prices were very reasonable.",
     rating: 5,
-    image: "/professional-woman-smiling.png",
+    image: "professional-woman-smiling.png",
   },
   {
     name: "Michael Chen",
@@ -16,7 +16,7 @@ const testimonials = [
     content:
       "I would like to express my great admiration for the car detailing service I received. They really took the time to notice their high commitment to cleanliness and precision in their work. The workers, Mohammed excels in his accuracy and focus on the small details.",
     rating: 5,
-    image: "/professional-man-smiling.png",
+    image: "professional-man-smiling.png",
   },
   {
     name: "Emily Rodriguez",
@@ -24,7 +24,7 @@ const testimonials = [
     content:
       "I love my car in which was a total mess. They guys shampooed wash car in a great price. Fantastic job guys keep up the good work!",
     rating: 5,
-    image: "/happy-woman-customer.png",
+    image: "happy-woman-customer.png",
   },
 ]
 
@@ -53,7 +53,7 @@ export function Testimonials() {
                 <p className="mb-6 text-primary-foreground/90 leading-relaxed">"{testimonial.content}"</p>
                 <div className="flex items-center gap-3">
                   <img
-                    src={testimonial.image || "/placeholder.svg"}
+                    src={testimonial.image || "placeholder.svg"}
                     alt={testimonial.name}
                     className="h-12 w-12 rounded-full object-cover"
                   />

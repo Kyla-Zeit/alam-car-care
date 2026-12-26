@@ -7,9 +7,9 @@ import "./globals.css"
 import { Suspense } from "react"
 
 export const metadata: Metadata = {
-  title: "Alam Car Care Centre - Professional Car Detailing in Beaverville",
+  title: "Alam Car Care Centre - Professional Car Detailing in Lincoln, Ontario",
   description:
-    "Premium car detailing services including interior cleaning, exterior wash, ceramic coating, and more. Beaverville's #1 rated car care centre.",
+    "Premium car detailing services including interior cleaning, exterior wash, ceramic coating, and more. Car care in Lincoln, Ontario.",
   generator: "v0.app",
 }
 

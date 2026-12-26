@@ -33,7 +33,7 @@ export function Footer() {
               </div>
             </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Professional car detailing services in Beaverville. Quality care for your vehicle since 2014.
+              Professional car detailing services in Lincoln, Ontario. Quality care for your vehicle since 2014.
             </p>
           </div>
 

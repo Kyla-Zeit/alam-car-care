@@ -21,7 +21,7 @@ export function Contact() {
           {/* Contact Form */}
           <Card className="border-border">
             <CardContent className="p-6">
-              <form className="space-y-4">
+              <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
                 <div className="grid gap-4 sm:grid-cols-2">
                   <div className="space-y-2">
                     <label htmlFor="firstName" className="text-sm font-medium text-foreground">
@@ -57,6 +57,9 @@ export function Contact() {
                 <Button type="submit" className="w-full bg-accent hover:bg-accent/90">
                   Send Message
                 </Button>
+                <p className="text-center text-xs text-muted-foreground">
+                  Demo form — it does not send yet. Please call or email us instead.
+                </p>
               </form>
             </CardContent>
           </Card>
@@ -85,7 +88,7 @@ export function Contact() {
                   </div>
                   <div>
                     <h3 className="mb-1 font-semibold text-foreground">Phone</h3>
-                    <a href="tel:+1234567890" className="text-muted-foreground hover:text-accent transition-colors">
+                    <a href="tel:+14379852153" className="text-muted-foreground hover:text-accent transition-colors">
                       (437) 985-2153
                     </a>
                   </div>
